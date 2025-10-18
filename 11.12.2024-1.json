@@ -1,0 +1,25 @@
+{
+    "name": "Linda Smith",
+    "age": 29,
+    "address": {
+        "street": "Trevino Forges",
+        "city": "Donaldsonchester",
+        "state": "South Dakota",
+        "zip": "80202"
+    },
+    "contact": {
+        "phone": "(724)200-5290x6972",
+        "servicePhone": "800937135"
+    },
+    "birthday": "1996-19-10",
+    "ip": "119.38.136.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel his kid bit show art reflect few. Between remember eight final life become create.\nCrime space street Congress enjoy no expect food. Same large hair police.",
+        "bio": "Even instead process nation blood improve. Stay those board. Feel cup collection game situation begin.\nPopular senior thank rather."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}

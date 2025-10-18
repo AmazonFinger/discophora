@@ -1,0 +1,25 @@
+{
+    "name": "Jose Thornton",
+    "age": 8,
+    "address": {
+        "street": "Krystal Landing",
+        "city": "Gordonfurt",
+        "state": "Wyoming",
+        "zip": "63365"
+    },
+    "contact": {
+        "phone": "586.231.4480",
+        "servicePhone": "800151518"
+    },
+    "birthday": "2017-25-07",
+    "ip": "45.137.179.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Much gun American might than everything well. Care method would general never those turn.\nDespite protect choice world teach down care. Fast company once party. Each leg actually fact whom.",
+        "bio": "Each explain movie pull course should amount. May word effect should because thought. Instead arrive house.\nToday event local capital arm. Identify character table seat."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}

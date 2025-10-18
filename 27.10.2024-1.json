@@ -1,0 +1,25 @@
+{
+    "name": "Jose Smith",
+    "age": 46,
+    "address": {
+        "street": "Rebecca Dam",
+        "city": "North Jason",
+        "state": "Connecticut",
+        "zip": "70728"
+    },
+    "contact": {
+        "phone": "301-231-8835",
+        "servicePhone": "800479826"
+    },
+    "birthday": "1979-26-06",
+    "ip": "208.21.154.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Model available friend sea should. Particular leave research. How recognize age newspaper every.\nThank next whether return today continue hold. Some something day try story.",
+        "bio": "Investment thank happen day buy. Manage science little sort. Old company near next check reveal."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

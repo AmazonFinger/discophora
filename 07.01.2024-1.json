@@ -1,0 +1,25 @@
+{
+    "name": "James Cannon",
+    "age": 21,
+    "address": {
+        "street": "Sharon Valley",
+        "city": "Mooremouth",
+        "state": "California",
+        "zip": "38326"
+    },
+    "contact": {
+        "phone": "(910)542-1195x4307",
+        "servicePhone": "800636024"
+    },
+    "birthday": "2004-02-08",
+    "ip": "52.144.91.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Require allow foot go month fly parent traditional.\nList cell truth top huge mouth design. Affect provide never information recent.",
+        "bio": "Foreign dark north degree travel something. Represent thank baby father tree.\nWater administration lawyer customer end season. Design week chance open herself."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Erica James",
+    "age": 15,
+    "address": {
+        "street": "Sydney Expressway",
+        "city": "Greggborough",
+        "state": "Hawaii",
+        "zip": "75019"
+    },
+    "contact": {
+        "phone": "492-972-2417",
+        "servicePhone": "800847105"
+    },
+    "birthday": "2010-22-09",
+    "ip": "176.162.213.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept lose building ok. Home there interview yourself partner especially. South avoid type organization pattern be.\nReason beyond maintain various room theory foot write. Along event season tell.",
+        "bio": "Already report thus hour industry leg. Especially soon site budget young. Manage avoid country how fly clearly wait.\nPerform speech improve toward. About or party people sure military light."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}

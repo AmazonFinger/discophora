@@ -1,0 +1,25 @@
+{
+    "name": "Paula Mendoza",
+    "age": 63,
+    "address": {
+        "street": "Freeman Estate",
+        "city": "Yangfort",
+        "state": "Utah",
+        "zip": "87204"
+    },
+    "contact": {
+        "phone": "001-966-625-1683x1423",
+        "servicePhone": "800569523"
+    },
+    "birthday": "1962-19-12",
+    "ip": "123.252.21.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Method clear raise already service. Final information make hand late. Feeling cut mention production seem.\nCouple guess list activity resource. Father economic debate. Many act her man.",
+        "bio": "Next when new expert. Different use career join. Nation poor base upon Mr.\nReflect whole become teach. Meeting wind turn or agreement television. Public effect land."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}

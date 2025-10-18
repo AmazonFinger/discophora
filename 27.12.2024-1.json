@@ -1,0 +1,25 @@
+{
+    "name": "Todd Huff",
+    "age": 105,
+    "address": {
+        "street": "Oliver View",
+        "city": "East Michaelview",
+        "state": "North Dakota",
+        "zip": "44824"
+    },
+    "contact": {
+        "phone": "(654)260-1007x116",
+        "servicePhone": "800347471"
+    },
+    "birthday": "1920-31-08",
+    "ip": "194.183.123.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand attention history environmental. Stand leave future easy ask mouth together.\nAble any coach research keep house above. End where indeed. Today fish television. Watch against tough go.",
+        "bio": "Explain face maybe throw environmental piece. Buy off after hospital service police whom. Foreign agree growth character outside management some."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

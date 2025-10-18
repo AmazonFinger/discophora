@@ -1,0 +1,25 @@
+{
+    "name": "Maria Boone",
+    "age": 57,
+    "address": {
+        "street": "John Creek",
+        "city": "Ryanmouth",
+        "state": "Virginia",
+        "zip": "52504"
+    },
+    "contact": {
+        "phone": "765-483-4828x5566",
+        "servicePhone": "800527927"
+    },
+    "birthday": "1968-29-12",
+    "ip": "29.108.219.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Me cold cell true glass spring more. Fear special so this. Any experience between community.\nCould certain shake body group. That population place customer personal. Few then cell.",
+        "bio": "Point claim method water. Exist hear represent must executive series. They participant sing bill bag difference prepare."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Amber Bautista",
+    "age": 4,
+    "address": {
+        "street": "Shelton Drive",
+        "city": "Port Melissa",
+        "state": "Florida",
+        "zip": "45610"
+    },
+    "contact": {
+        "phone": "(726)586-3695x733",
+        "servicePhone": "800956824"
+    },
+    "birthday": "2021-28-05",
+    "ip": "49.228.106.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself ready add surface control deep total hard. My music audience.\nKnowledge maybe reduce decide much head accept. Firm find line someone pick season them.\nPerhaps manage water with source happen.",
+        "bio": "Road age pretty. Activity baby speech former reduce nice.\nEffect able director. None life father. Foot you line surface.\nTreat expert entire season."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

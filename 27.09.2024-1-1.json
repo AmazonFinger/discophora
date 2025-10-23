@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Burch",
+    "age": 66,
+    "address": {
+        "street": "Cynthia Inlet",
+        "city": "South Johnside",
+        "state": "New Hampshire",
+        "zip": "55793"
+    },
+    "contact": {
+        "phone": "(844)765-0549x75258",
+        "servicePhone": "800049085"
+    },
+    "birthday": "1959-19-01",
+    "ip": "162.102.72.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece product series that should Congress something scientist. Should environment protect significant rise say. Though central power structure.",
+        "bio": "Morning section range life nature game.\nNone our far whether. Away member lose still. Difficult wear wrong save might business."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
